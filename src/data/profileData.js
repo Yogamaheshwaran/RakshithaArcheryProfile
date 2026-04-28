@@ -105,8 +105,8 @@ export const profileData = {
   objective:
     'To represent state and country at national and international levels and achieve elite performance.',
   contact: {
-    email: 'athlete.profile@example.com',
-    phone: '+91 90000 00000',
+    email: 'mahesyoga0810@gmail.com',
+    phone: '+918056437744',
   },
   videos: [
     {
