@@ -1,15 +1,18 @@
+const baseUrl = import.meta.env.BASE_URL
+const asset = (path) => `${baseUrl}${path.replace(/^\//, '')}`
+
 export const profileData = {
   name: 'Rakshitha',
   tagline: 'Young Competitive Compound Archer',
   age: 9,
   state: 'Tamil Nadu, India',
   discipline: 'Compound Archery',
-  heroImage: '/gallery/image-14.jpg',
+  heroImage: asset('/gallery/image-14.jpg'),
   profileCollage: [
-    '/gallery/image-14.jpg',
-    '/tournament/tournament-09.jpg',
-    '/tournament/tournament-12.jpg',
-    '/tournament/tournament-16.jpg',
+    asset('/gallery/image-14.jpg'),
+    asset('/tournament/tournament-09.jpg'),
+    asset('/tournament/tournament-12.jpg'),
+    asset('/tournament/tournament-16.jpg'),
   ],
   athleteOverview:
     'A highly dedicated and accomplished young compound archer from Tamil Nadu, demonstrating exceptional performance and consistency from the age of 7.',
@@ -110,39 +113,39 @@ export const profileData = {
   },
   videos: [
     {
-      src: '/videos/practice-01.mp4',
-      poster: '/gallery/image-14.jpg',
+      src: asset('/videos/practice-01.mp4'),
+      poster: asset('/gallery/image-14.jpg'),
       title: 'Practice Session 1',
     },
     {
-      src: '/videos/practice-02.mp4',
-      poster: '/gallery/image-16.jpg',
+      src: asset('/videos/practice-02.mp4'),
+      poster: asset('/gallery/image-16.jpg'),
       title: 'Practice Session 2',
     },
     {
-      src: '/videos/practice-03.mp4',
-      poster: '/gallery/image-14.jpg',
+      src: asset('/videos/practice-03.mp4'),
+      poster: asset('/gallery/image-14.jpg'),
       title: 'Practice Session 3',
     },
     {
-      src: '/videos/practice-04.mp4',
-      poster: '/gallery/image-16.jpg',
+      src: asset('/videos/practice-04.mp4'),
+      poster: asset('/gallery/image-16.jpg'),
       title: 'Practice Session 4',
     },
     {
-      src: '/videos/practice-05.mp4',
-      poster: '/gallery/image-14.jpg',
+      src: asset('/videos/practice-05.mp4'),
+      poster: asset('/gallery/image-14.jpg'),
       title: 'Tournament Clip 1',
     },
   ],
   gallery: [
     ...Array.from({ length: 16 }, (_, index) => ({
-      src: `/gallery/image-${String(index + 1).padStart(2, '0')}.jpg`,
+      src: asset(`/gallery/image-${String(index + 1).padStart(2, '0')}.jpg`),
       title: `Athlete Moment ${index + 1}`,
       type: index < 13 ? 'Certificate' : 'Photo',
     })),
     ...Array.from({ length: 18 }, (_, index) => ({
-      src: `/tournament/tournament-${String(index + 1).padStart(2, '0')}.jpg`,
+      src: asset(`/tournament/tournament-${String(index + 1).padStart(2, '0')}.jpg`),
       title: `Tournament Photo ${index + 1}`,
       type: 'Tournament',
     })),
